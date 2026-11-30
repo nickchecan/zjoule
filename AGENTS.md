@@ -1,6 +1,8 @@
 ## Commit messages
 
-Commit messages follow Angular semantic-release conventions, even when semantic-release isn't set up. Format: `<type>(<scope>): <subject>`.
+Commit messages follow Angular semantic-release conventions. Format: `<type>(<scope>): <subject>`.
+
+`.releaserc` uses the Angular preset and releases from `main`. The release job runs semantic-release on `main` when `RELEASE_ENABLED` is `true`, the commit message does not contain `skip ci`, and the push changes `com.developer.nefarious.zjoule.feature`, `com.developer.nefarious.zjoule.plugin`, `com.developer.nefarious.zjoule.test`, or `com.developer.nefarious.zjoule.updatesite`. Commit types drive the version: `feat` bumps minor, `fix` and `perf` bump patch, and a `BREAKING CHANGE:` footer bumps major. The Angular preset does not treat `type!:` as breaking. Other types do not release. A revert bumps patch only when the message includes `This reverts commit <hash>`; `revert: <original header>` does not.
 
 Types:
 

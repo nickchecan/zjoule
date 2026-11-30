@@ -35,12 +35,15 @@ The type must be one of the following:
 | ------------ | -------------------------------------------------------------------------------------------------------- |
 | **feat**     | A new feature (this triggers a new version release).                                                     |
 | **fix**      | A bug fix.                                                                                               |
-| **docs**     | Documentation-only changes.                                                                              |
-| **style**    | Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc.). |
+| **perf**     | A performance improvement.                                                                               |
 | **refactor** | A code change that neither fixes a bug nor adds a feature.                                               |
+| **docs**     | Documentation-only changes.                                                                              |
 | **test**     | Adding missing or correcting existing tests.                                                             |
+| **build**    | Build scripts, bundlers or external dependencies (for example package.json or Dockerfiles).              |
+| **ci**       | CI/CD config and workflow scripts (for example GitHub Actions).                                          |
 | **chore**    | Changes to the build process or auxiliary tools and libraries such as documentation generation.          |
-| **try**      | Operation that needs to be tested through an unconventional method (pipeline and others)                 |
+| **style**    | Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc.). |
+| **revert**   | Reverting a previous commit, written as `revert: <original header>`.                                     |
 
 
 Adding a new feature is highly recommended as it contributes significantly to the project's growth.
